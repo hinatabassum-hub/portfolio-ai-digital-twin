@@ -1,0 +1,92 @@
+{
+  "personal_info": {
+    "name": "Hina Tabassum",
+    "email": "hinatabassum480@gmail.com",
+    "phone": "03496252296",
+    "location": "P/O kassesay, Tehsil Pindi Bhattian, District Hafizabad, Pindi Bhattian, 5280, Pakistan",
+    "date_of_birth": "2006-08-14",
+    "nationality": "Pakistani",
+    "linkedin": "https://www.linkedin.com/in/hina-tabassum-62a7263a8",
+    "headline": "Software Engineering Student"
+  },
+  "profile": "Developing a strong foundation in software development, with an understanding of programming principles, database design and application quality. Brings curiosity, care and a structured approach to learning, and is keen to contribute to creating useful, dependable digital solutions.",
+  "education": [
+    {
+      "degree": "Intermediate of Computer Science",
+      "institution": "Punjab Group of Colleges, Pindi Bhattian",
+      "start_year": 2022,
+      "end_year": 2024,
+      "description": [
+        "Studied computer programming fundamentals, including algorithms, variables, control structures and writing programmes to solve introductory problems."
+      ]
+    },
+    {
+      "degree": "BS Software Engineering",
+      "institution": "University of Agriculture Faisalabad, Faisalabad",
+      "start_year": 2024,
+      "end_year": 2028,
+      "status": "In progress"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Creating a Free Business Page with Blogger",
+      "date": "2026-05"
+    },
+    {
+      "name": "Getting Started with Microsoft Excel",
+      "date": "2025-10"
+    },
+    {
+      "name": "Create a Promotional Video using Canva",
+      "date": "2025-07"
+    },
+    {
+      "name": "Generative And Agentic AI Application Developer",
+      "date": "2026-10",
+      "topics": [
+        "Generative AI Application Development with Large Language Models",
+        "Building Retrieval-Augmented Generation (RAG) Applications"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming fundamentals",
+      "proficiency_percent": 40
+    },
+    {
+      "name": "Generative and agentic AI application development",
+      "proficiency_percent": 60
+    },
+    {
+      "name": "Blogging",
+      "proficiency_percent": 40
+    },
+    {
+      "name": "Event management",
+      "proficiency_percent": 40
+    }
+  ],
+  "languages": [
+    {
+      "name": "Urdu",
+      "proficiency_percent": 100
+    },
+    {
+      "name": "English",
+      "proficiency_percent": 40
+    }
+  ],
+  "projects": ["ai resume analyser","ai social media post content generator","cofee shop website"],
+  "social_links": {
+    "linkedin": "https://www.linkedin.com/in/hina-tabassum-62a7263a8",
+    "github": "https://github.com/hinatabassum"
+  },
+    "interests": [
+        "Software development",
+        "Artificial intelligence",
+        "Blogging",
+        "Event management"
+    ]
+}
